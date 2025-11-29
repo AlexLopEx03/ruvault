@@ -1,0 +1,15 @@
+[package]
+name = "ruvault"
+version = "0.3.0"
+edition = "2024"
+
+[dependencies]
+aes-gcm = "0.10.3"
+argon2 = "0.5.3"
+clap = { version = "4.5.51", features = ["derive"] }
+indicatif = "0.18.3"
+rand = "0.8"
+rpassword = "7.4.0"
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.145"
+zeroize = "1.8.2"
